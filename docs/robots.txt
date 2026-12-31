@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sungwooan4930.github.io/sitemap.xml
