@@ -84,7 +84,7 @@ if($('finder')){
 }
 if($('forget'))$('forget').onclick=()=>{
   try{
-    for(const k of ['favorites','best:color','best:memory','best:reflex','lights-daily'])localStorage.removeItem('hankan:'+k)
+    for(const k of ['favorites','best:color','best:memory','best:reflex','lights-daily','stroll-daily'])localStorage.removeItem('hankan:'+k)
     paintSaves();notify('이 브라우저에서 책갈피와 게임 기록을 지웠어요.')
   }catch{notify('이 브라우저에서 저장소에 접근할 수 없어요.')}
 }
