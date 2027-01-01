@@ -1,5 +1,5 @@
-@font-face{font-family:Pretendard;src:url(fonts/PretendardVariable.woff2) format('woff2');font-style:normal;font-weight:45 920;font-display:swap}
-:root{color-scheme:light;--ink:#1b213c;--muted:#5c647c;--line:#dfe4ee;--light:#f7f8fc;--main:#4e50cb;--hover:#3737a0;--soft:#e7eaff;--shadow:0 5px 16px #1a254609;--curve:20px;--space:clamp(18px,3vw,32px);font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;color:var(--ink);font-synthesis:none}
+@font-face{font-family:HankanUI;src:url('/assets/fonts/HankanUI.woff2') format('woff2');font-style:normal;font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--ink:#1b213c;--muted:#5c647c;--line:#dfe4ee;--light:#f7f8fc;--main:#4e50cb;--hover:#3737a0;--soft:#e7eaff;--shadow:0 5px 16px #1a254609;--curve:20px;--space:clamp(18px,3vw,32px);font-family:HankanUI,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;color:var(--ink);font-synthesis:none}
 *{box-sizing:border-box}
 body{margin:0;font-size:1rem;letter-spacing:-.021em;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere;background:#f8f9fd}
 body.site-travel{--main:#087662;--hover:#045446;--soft:#d7f6ed}
